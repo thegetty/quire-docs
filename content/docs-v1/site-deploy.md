@@ -9,9 +9,15 @@ aliases:
 
 A Quire site is designed to be hosted on virtually any web server, either one your institution already runs, or a new server from the hosting service of your choice. You do not need any special back-end setup. If you plan to include PDF and EPUB e-book files as part of you published project, it's important that you start by following the directions in the [“PDF Output”](/docs-v1/pdf/) and [“EPUB Output”](/docs-v1/epub/) sections of this guide before proceeding.
 
-{{< q-class "box tip" >}}
-- Before deploying your site, carefully check over all the [metadata and configuration](/docs-v1/metadata-configuration/) data in your project’s `config.yaml` and `publication.yaml` files to ensure it is complete and accurate.
-{{< /q-class >}}
+## Deploy Checklist
+
+- **Double-check your project data.** Carefully check over all the [metadata and configuration](/docs-v1/metadata-configuration/) data in your project’s `config.yaml` and `publication.yaml` files to ensure it is complete and accurate.
+
+- **Update the static-cover.jpg file.** This file is used both as a promotional image for social media sharing, as well as the cover image for your EPUB file. The default version is from the demo project and should be replaced. Running `quire preview`, adjusting the browser window to a desirable size, and taking a screenshot is an easy way to customize it for your project.
+
+- **Update the favicon for your site.** The favicon (favorite icon) is the small icon that appears in browser tabs for every website you visit. Your Quire project includes a Quire logo favicon. You can change it by changing the `content/_assets/images/icons/favicon.ico` file to your own version. Generate one with an existing image at sites like [favicon.io](https://favicon.io/).
+
+- **Remove unused demo files and data.** Every new Quire project comes loaded with a number of files used as a demo or sample publication to get you started. You've likely overwritten or deleted all the demo Markdown files you don't need, but did you do the same with images? Remove unused images files from `content/_assets/images` and its subdirectories.
 
 ## Test Deploy
 
@@ -116,7 +122,7 @@ Should you need to make any updates to your site, just merge the changes and Net
 
 GitHub enables you to not only host your project code, but you can also use it to host a live version of your site. Learn more on the [GitHub Pages](https://pages.github.com/) website.
 
-{{< q-class "box warn" >}}
+{{< q-class "box warning" >}}
 - While the below instructions work as of December 2023, we have found that there are occasionally glitches. If you encounter any issues following the instructions below, please post about it on our [community forum](https://github.com/thegetty/quire/discussions) so that we can provide assistance and improve our documentation. 
 {{< /q-class >}}
 
